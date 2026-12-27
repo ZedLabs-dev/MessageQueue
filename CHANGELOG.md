@@ -6,13 +6,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- MessagePack 3.1.12 → 3.1.13, its security release (string keys with trailing NUL bytes could match shorter member
+  names when deserializing untyped data; also LZ4 and type-name fixes). 3.1.13 changed MessagePack's assembly
+  version, so **1.0.0-rc.1 fails with `FileNotFoundException`, even for JSON, in an application that upgrades
+  MessagePack to 3.1.13**. Packages built from this change are not affected.
+- RabbitMQ.Client 7.2.2 → 7.3.1: 7.2.x is end of life and the client's security fixes ship only in 7.3, including a
+  nesting-depth limit on field tables. Its `amqps://` host-name flaw (GHSA-7xr9-fg47-hh5x) does not affect this
+  library, which sets `AcceptablePolicyErrors` itself after applying the connection string.
+
 ### Dependencies
 
-- Microsoft.Extensions.* and System.Threading.RateLimiting 10.0.13 → 10.0.15 (the packages' minimum dependency
-  versions), Microsoft.SourceLink.GitHub 10.0.404. The library stays on the 10.0.x line while it targets .NET 10.
-- Samples, benchmarks and tests: OpenTelemetry 1.21.0, Testcontainers 4.17.0 (the mutual TLS fixture moves off the
-  `WithResourceMapping(byte[], string, ...)` overload it obsoleted), xunit.v3 4.0.3, Microsoft.NET.Test.Sdk 18.12.0,
-  coverlet.collector 10.1.1, ReportGenerator 5.6.1.
+- Microsoft.Extensions.* and System.Threading.RateLimiting 10.0.13 → 10.0.16 (the packages' minimum dependency
+  versions), Microsoft.SourceLink.GitHub 10.0.405. The library stays on the 10.0.x line while it targets .NET 10.
+- Samples, benchmarks and tests: OpenTelemetry 1.22.0, Testcontainers 4.17.0 (the mutual TLS fixture moves off the
+  `WithResourceMapping(byte[], string, ...)` overload it obsoleted), xunit.v3 4.0.4, xunit.runner.visualstudio 4.0.2, Microsoft.NET.Test.Sdk 18.13.0,
+  coverlet.collector 10.1.1, ReportGenerator 5.6.3.
 
 ### Tests
 
