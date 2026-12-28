@@ -30,7 +30,7 @@
   <PropertyGroup Label="Package">
     <VersionPrefix>1.0.0</VersionPrefix>
     <!-- Release blocker for 1.0.0 final: the Azure Service Bus integration specs have never run against a real broker (CHANGELOG). -->
-    <VersionSuffix>rc.1</VersionSuffix>
+    <VersionSuffix>rc.2</VersionSuffix>
     <Authors>ZedLabs</Authors>
     <Company>ZedLabs</Company>
     <Copyright>Copyright 2026 ZedLabs</Copyright>

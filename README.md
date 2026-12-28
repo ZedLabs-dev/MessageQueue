@@ -5,7 +5,7 @@ Provider-agnostic event messaging for .NET 10. Applications code against `IMessa
 interchangeable providers chosen in configuration. Every provider runs deliveries through one pipeline: size limit,
 deserialization, your handler, then retry with real backoff and dead-lettering.
 
-> Status: `1.0.0-rc.1`. The Azure Service Bus integration specs have not yet run against a real namespace, which
+> Status: `1.0.0-rc.2`. The Azure Service Bus integration specs have not yet run against a real namespace, which
 > blocks 1.0.0 (see the [CHANGELOG](CHANGELOG.md)).
 
 ## Packages

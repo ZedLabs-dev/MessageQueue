@@ -2,7 +2,7 @@
 
 Where each item of [PRODUCTION-READINESS-PLAN.md](../PRODUCTION-READINESS-PLAN.md) stands, with the evidence. The
 plan file itself is the owner's and is left unchanged; this page is its tracking view. Status as of 2026-10-23,
-version `1.0.0-rc.1`.
+version `1.0.0-rc.2`.
 
 **Done** = implemented, specified and documented. **Partial** = done in part; the remaining gap is named and can be
 closed without the owner. **Open** = not done. **Blocked** = whatever remains can only be closed by the owner (an

@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0-rc.2] - 2026-12-28
+
+A second release candidate: security updates for MessagePack and RabbitMQ.Client, and a fix for the crash rc.1 has
+with MessagePack 3.1.13. No public API changes. Upgrade all `ZedLabs.MessageQueue` packages together.
+
 ### Security
 
 - MessagePack 3.1.12 → 3.1.13, its security release (string keys with trailing NUL bytes could match shorter member

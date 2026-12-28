@@ -20,7 +20,7 @@ dotnet add package Microsoft.Extensions.Hosting
 dotnet add package OpenTelemetry.Extensions.Hosting    # only for the telemetry step: AddOpenTelemetry()
 ```
 
-The packages are versioned `1.0.0-rc.1` (pre-release). If your feed does not have them yet, build them with
+The packages are versioned `1.0.0-rc.2` (pre-release). If your feed does not have them yet, build them with
 `dotnet pack ZedLabs.MessageQueue.sln -c Release -o artifacts` and add `artifacts/` as a local package source.
 
 ## 2. A message type
